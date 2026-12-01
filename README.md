@@ -1,6 +1,6 @@
 # Plataforma Articulável
 
-Modelos 3D, em formato STL, das peças impressas da plataforma articulável desenvolvida no Trabalho de Conclusão de Curso "Automação do Manejo de Substrato em Plantas Medicinais Utilizando Sistema por Gravidade em Plataforma Articulável", de Thiago Leão Marra, orientado pelo Prof. Dr. Dimitri Campos Viana, no curso de Engenharia de Controle e Automação da Universidade Federal de Lavras (UFLA), 2026.
+Modelos 3D, em formato STL, das peças impressas da plataforma articulável desenvolvida no Trabalho de Conclusão de Curso "Automação de um Biorreator de Imersão Temporária por Gravidade em Plataforma Articulável", de Thiago Leão Marra, orientado pelo Prof. Dr. Dimitri Campos Viana, no curso de Engenharia de Controle e Automação da Universidade Federal de Lavras (UFLA), 2026.
 
 <p align="center">
   <img src="Plataforma_Estendida.png" alt="Montagem tridimensional da plataforma na posição estendida" height="340">
